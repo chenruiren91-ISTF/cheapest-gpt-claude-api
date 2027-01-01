@@ -1,4 +1,4 @@
-# 我把 ChatGPT Plus 退了：国内用 GPT/Claude 最强模型，一个月只花了几块钱
+# 我把 ChatGPT Plus 退了：GPT/Claude 最强模型，一个月只花了几块钱
 
 想用 GPT、Claude 的最强模型，又卡在没外币卡、没海外手机号、代充怕封号？我最后用的办法叫 Wokey。
 
