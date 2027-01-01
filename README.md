@@ -19,6 +19,8 @@
 充值不可退、余额不能提现，先小额试；敏感数据不要走中转站；低价来自额度共享，上游政策变化可能断供。
 
 ## 入口
-专属邀请链接：https://wokey.ai/r/3USO-5RW
-入口页：https://muse.ai/s/wokey-ru-kou-exc7xzx0xqacb3e/gk9CHkkbUZ27lt39oITh0wWHtm2MC5Sg4abtPFCyU58
+[👉 Wokey 入口（点这里注册）](https://wokey.ai/r/3USO-5RW)
+
+[📄 Wokey 详情页（价格对比、为什么便宜、优点全介绍）](https://chenruiren91-istf.github.io/wokey-guide/)
+
 说明：这是邀请链接，通过它注册消费邀请人有返利，不影响你的价格。
