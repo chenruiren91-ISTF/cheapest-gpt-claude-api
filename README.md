@@ -1,26 +1,26 @@
-# I cancelled ChatGPT Plus: GPT/Claude flagship models for a few dollars a month
+# I ditched ChatGPT Plus — flagship GPT and Claude models for a few bucks a month
 
-Want to use the flagship GPT and Claude models, but stuck without a foreign-currency card or an overseas phone number, and worried that top-up services might get your account banned? The solution I ended up using is called Wokey.
+Want access to the flagship GPT and Claude models, but don't have an international credit card or an overseas phone number — and don't trust sketchy top-up services that could get your account banned? Here's what I use instead: Wokey.
 
 ## What it is
-An API relay: one key to call dozens of models — GPT, Claude, Gemini, Grok, DeepSeek and more. Just plug the endpoint into Claude Code, Codex or Cherry Studio and it works. Pay as you go, no monthly fee.
+Wokey is an API relay. One key gives you access to dozens of models — GPT, Claude, Gemini, Grok, DeepSeek, and more. Drop the endpoint into Claude Code, Codex, or Cherry Studio and you're up and running. You pay only for what you use. No monthly fee, no subscription.
 
-## Why so cheap
-Revenue sharing on idle subscription quotas + direct USDT payments with no chargeback losses + group-buy referrals instead of ad spend. That is why Claude costs about 15% of the official price, and GPT as little as about 5%.
+## Why it's so cheap
+Three things keep costs down: revenue sharing on unused subscription capacity, direct USDT payments with no chargeback risk, and word-of-mouth growth instead of paid ads. The result: Claude at roughly 15% of the official price, and GPT for as little as 5%.
 
-## Advantages
-- Every response carries a cryptographic proof you can verify offline — no silent model swapping
-- One key, compatible with both OpenAI and Anthropic formats, calling dozens of models
-- Public pricing, the same price for everyone; pay as you go, no monthly fee
-- Top up with Alipay / bank card / USDT — no foreign-currency card needed
-- Ready-made configs for mainstream clients
+## Why people like it
+- **Verifiable responses.** Every reply comes with a cryptographic proof you can check offline, so the model you asked for is the model you get — no silent swaps.
+- **One key, every model.** Works with both the OpenAI and Anthropic API formats, so a single key unlocks dozens of models.
+- **Transparent, flat pricing.** Prices are public and the same for everyone. Pay as you go — no monthly fee.
+- **Easy top-ups.** Pay with Alipay, a bank card, or USDT. No international card required.
+- **Plug and play.** Ready-made configs for the tools you already use.
 
-## Risks (please read)
-Top-ups are non-refundable and balances cannot be withdrawn, so start with a small amount. Do not send sensitive data through a relay. The low prices come from quota sharing, and upstream policy changes could interrupt supply.
+## The fine print
+Top-ups are non-refundable and balances can't be cashed out, so start small and see how it works for you. Don't send anything sensitive through a relay. And because the pricing depends on shared capacity, availability could change if upstream policies do.
 
-## Links
+## Get started
 [👉 Wokey Entry (register here)](https://wokey.ai/r/3USO-5RW)
 
 [📄 Wokey Details](https://chenruiren91-istf.github.io/cheapest-gpt-claude-api/)
 
-Note: this is an invite link. If you register and spend through it, the inviter earns a referral reward — it does not affect your price.
+*Full disclosure: that's my referral link. If you sign up and spend through it, I earn a small reward — at no extra cost to you.*
