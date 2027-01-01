@@ -21,6 +21,6 @@
 ## 入口
 [👉 Wokey 入口（点这里注册）](https://wokey.ai/r/3USO-5RW)
 
-[📄 Wokey 详情页（价格对比、为什么便宜、优点全介绍）](https://chenruiren91-istf.github.io/wokey-guide/)
+[📄 Wokey 详情页（价格对比、为什么便宜、优点全介绍）](https://chenruiren91-istf.github.io/cheapest-gpt-claude-api/)
 
 说明：这是邀请链接，通过它注册消费邀请人有返利，不影响你的价格。
