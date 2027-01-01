@@ -1,26 +1,26 @@
-# 我把 ChatGPT Plus 退了：GPT/Claude 最强模型，一个月只花了几块钱
+# I cancelled ChatGPT Plus: GPT/Claude flagship models for a few dollars a month
 
-想用 GPT、Claude 的最强模型，又卡在没外币卡、没海外手机号、代充怕封号？我最后用的办法叫 Wokey。
+Want to use the flagship GPT and Claude models, but stuck without a foreign-currency card or an overseas phone number, and worried that top-up services might get your account banned? The solution I ended up using is called Wokey.
 
-## 它是什么
-一个 API 中转站：一个 Key，GPT、Claude、Gemini、Grok、DeepSeek 几十个模型随便调；Claude Code、Codex、Cherry Studio 填上地址就能用；按量扣费，没有月费。
+## What it is
+An API relay: one key to call dozens of models — GPT, Claude, Gemini, Grok, DeepSeek and more. Just plug the endpoint into Claude Code, Codex or Cherry Studio and it works. Pay as you go, no monthly fee.
 
-## 为什么便宜
-订阅闲置额度共享分成 + USDT 直收无退款坏账 + 拼团裂变省广告费，所以 Claude 约官方价 15%、GPT 低至约 5%。
+## Why so cheap
+Revenue sharing on idle subscription quotas + direct USDT payments with no chargeback losses + group-buy referrals instead of ad spend. That is why Claude costs about 15% of the official price, and GPT as little as about 5%.
 
-## 优点
-- 每条响应带可离线核对的密码学证明，防偷换模型
-- 一个 Key 兼容 OpenAI / Anthropic 两种格式，调几十个模型
-- 公开定价、所有人同价；按量扣费无月费
-- 支付宝 / 银行卡 / USDT 充值，不用外币卡
-- 主流客户端现成配置
+## Advantages
+- Every response carries a cryptographic proof you can verify offline — no silent model swapping
+- One key, compatible with both OpenAI and Anthropic formats, calling dozens of models
+- Public pricing, the same price for everyone; pay as you go, no monthly fee
+- Top up with Alipay / bank card / USDT — no foreign-currency card needed
+- Ready-made configs for mainstream clients
 
-## 风险（必须说清）
-充值不可退、余额不能提现，先小额试；敏感数据不要走中转站；低价来自额度共享，上游政策变化可能断供。
+## Risks (please read)
+Top-ups are non-refundable and balances cannot be withdrawn, so start with a small amount. Do not send sensitive data through a relay. The low prices come from quota sharing, and upstream policy changes could interrupt supply.
 
-## 入口
-[👉 Wokey 入口（点这里注册）](https://wokey.ai/r/3USO-5RW)
+## Links
+[👉 Wokey Entry (register here)](https://wokey.ai/r/3USO-5RW)
 
-[📄 Wokey 详情页（价格对比、为什么便宜、优点全介绍）](https://chenruiren91-istf.github.io/cheapest-gpt-claude-api/)
+[📄 Wokey Details](https://chenruiren91-istf.github.io/cheapest-gpt-claude-api/)
 
-说明：这是邀请链接，通过它注册消费邀请人有返利，不影响你的价格。
+Note: this is an invite link. If you register and spend through it, the inviter earns a referral reward — it does not affect your price.
